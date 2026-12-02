@@ -1,10 +1,14 @@
-### ENCODER 8TO3 DATAFLOW Modelling
-
+### ENCODER 8 TO 3 DATAFLOW MODELLING
+## NAME: SWARNA PRIYA S
+## REG.NO: 212225040447
+## DATE: 02.12.2026
 **AIM:**
 
 To implement  Encoder 8 To 3 in Dataflow Modelling using verilog and validating their functionality using their functional tables
 
-**SOFTWARE REQUIRED:** Quartus prime
+**SOFTWARE REQUIRED:** 
+
+Quartus prime
 
 **THEORY**
 
@@ -36,21 +40,44 @@ Figure 02  Encoder 8 * 3
 
 **Procedure**
 
-/* write all the steps invloved */
+1.Type the program in Quartus software.
+
+2.Compile and run the program.
+
+3.Generate the RTL schematic and save the logic diagram.
+
+4.Create nodes for inputs and outputs to generate the timing diagram.
+
+5.For different input combinations generate the timing diagram.
 
 **PROGRAM**
 
 /* Program for Encoder 8 To 3 in Dataflow Modelling and verify its truth table in quartus using Verilog programming. 
 
-Developed by: RegisterNumber:
+
+```
+module ex05(din, a, b, c);
+input [0:7] din;
+output a,b,c;
+assign a=din[4] | din[5] | din[6] | din[7];
+assign b=din[2] | din[3] | din[6] | din[7];
+assign c=din[1] | din[3] | din[5] | din[7];
+endmodule
+```
 */
 
 **RTL LOGIC FOR Encoder 8 To 3 in Dataflow Modelling**
 
+![rtl ex05](https://github.com/user-attachments/assets/77c47adc-bbad-49ec-8f7f-65f9dee68d86)
+
+
 **TIMING DIGRAMS FOR Encoder 8 To 3 in Dataflow Modelling**
+
+![image](https://github.com/user-attachments/assets/fd0a9ff4-dddc-43b2-938f-a71972a8f1d2)
+
 
 **RESULTS**
 
-
+Implementing Encoder 8 To 3 in Dataflow Modelling using verilog and validating their functionality using their functional tables executed succesfully.
 
 
